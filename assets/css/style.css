@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+.roboto {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 280px;
+    background-color: #fff;
+    border-right: 1px solid #e5e5e5;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: space-between;
+}
+
+.profile img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.profile strong {
+    font-weight: 500;
+}
+
+.profile .status {
+    font-size: 15px;
+    color:#BEC1BB;
+}
+
+.estado-usuario {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+}
+.iconos {
+
+    display: flex;
+
+}
+
+.iconos i {
+
+    padding: 0.5rem;
+    color: #828385;
+
+}
+
+.new-chat-section {
+    border-top: 1px solid #e5e5e5;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 30px 0; /* solo arriba y abajo */
+    margin: 0 -15px; /* anula el padding lateral del sidebar */
+    text-align: center; /* centra el botón */
+}
+
+.new-chat {
+    background-color: #A491D2;
+    color: #fff;
+    border: none;
+    padding: 20px 60px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.contact-list {
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 20px 0;
+    padding-right: 15px;
+    border-bottom: 1px solid #f0f0f0;
+    cursor: pointer;
+}
+
+.contact img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.contact strong {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.contact p {
+    font-size: 15px;
+    color: #828385;
+}
+
+/* Main area */
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.icon-box {
+    background-color:#A491D2;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.icon-box img {
+    width: 150px;
+    height: 150px;
+}
+
+.main h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.main p {
+    font-size: 25px;
+    color: gray;
+    max-width: 400px;
+}
